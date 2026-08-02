@@ -135,7 +135,8 @@ All game data is fetched once and cached, so navigating between pages doesn't tr
 
 ## 👤 Author
 
-**Maro** — Frontend Developer
+**OMAR 
+SAYED** — Frontend Developer
 - LinkedIn: [https://www.linkedin.com/in/omar-sayed-ibrahim/]
 
 
